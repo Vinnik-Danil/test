@@ -1,0 +1,67 @@
+{
+      "workflowApiVersion": "1.1",
+      "metaData": {
+            "icon": "images/icon.png",
+            "category": "message",
+            "label": "MW SMS"
+      },
+      "type": "REST",
+      "lang": {
+            "en-US": {
+                  "name": "MW SMS",
+                  "description": "Send SMS via MessageWhiz"
+            }
+      },
+      "arguments": {
+            "execute": {
+                  "inArguments": [
+                        {
+                              "phoneNumber": "{{Contact.Attribute.MobileNumber}}"
+                        },
+                        {
+                              "messageText": ""
+                        }
+                  ],
+                  "outArguments": [],
+                  "url": "https://mcpz93qwhq6jkgnmptd3g285c7d8.pub.sfmc-content.com/421tgs0w0hb",
+                  "verb": "POST",
+                  "body": "",
+                  "header": "",
+                  "format": "json",
+                  "useJwt": false,
+                  "timeout": 10000
+            }
+      },
+      "configurationArguments": {
+            "save": {
+                  "url": "https://httpbin.org/post",
+                  "verb": "POST",
+                  "useJwt": false
+            },
+            "publish": {
+                  "url": "https://httpbin.org/post",
+                  "verb": "POST",
+                  "useJwt": false
+            },
+            "validate": {
+                  "url": "https://httpbin.org/post",
+                  "verb": "POST",
+                  "useJwt": false
+            }
+      },
+      "userInterfaces": {
+            "configModal": {
+                  "height": 400,
+                  "width": 600,
+                  "url": "index.html"
+            }
+      },
+      "schema": {
+            "arguments": {
+                  "execute": {
+                        "inArguments": [],
+                        "outArguments": []
+                  }
+            }
+      }
+}
